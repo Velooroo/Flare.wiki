@@ -50,4 +50,4 @@ flare deploy user/my-project --device raspberrypi
 
 ---
 
-*Apache-2.0 © [VeloroLABS](https://github.com/Velooroo)*
+*Apache-2.0 © [Velooroo](https://github.com/Velooroo)*
