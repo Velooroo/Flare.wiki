@@ -46,8 +46,8 @@ flare deploy user/my-project --device raspberrypi
 
 ## Текущая версия
 
-**v0.2.1** · [Releases](https://github.com/Velooroo/Flare/releases) · [Changelog](./Roadmap#changelog)
+**v0.2.1** · [Releases](https://github.com/VeloroLABS/Flare/releases) · [Changelog](./Roadmap#changelog)
 
 ---
 
-*Apache-2.0 © [Velooroo](https://github.com/Velooroo)*
+*Apache-2.0 © [VeloroLABS](https://github.com/VeloroLABS)*
